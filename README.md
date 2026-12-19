@@ -17,3 +17,8 @@ Provide a brief summary of the project, the problem it solves, and the primary b
 * `dataset/`: Contains the raw and cleaned data files.
 * `dashboards/`: Includes the executable `.pbix` / `.twbx` files.
 * `images/`: Screenshots of the dashboard used in this README.
+* <img width="1367" height="666" alt="Screenshot 2026-09-23 075603" src="https://github.com/user-attachments/assets/5b8b30d0-b598-4ac2-b7d9-231343b0925e" />
+[MiniProject2_EmadNagyBotrosMansour.zip](https://github.com/user-attachments/files/36596151/MiniProject2_EmadNagyBotrosMansour.zip)
+<img width="311" height="627" alt="Screenshot 2026-09-23 075706" src="https://github.com/user-attachments/assets/20fb8606-9965-433b-a3de-88a5ecc97367" />
+<img width="1911" height="817" alt="Screenshot 2026-09-23 075639" src="https://github.com/user-attachments/assets/fe2dadcd-c010-4397-bc51-54082f79c5c3" />
+
